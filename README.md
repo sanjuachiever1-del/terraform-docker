@@ -1,76 +1,37 @@
-\# Terraform Docker Container
+# Terraform Docker Container
 
-
-
-\## Objective
-
-
+## Objective
 
 Provision a local Docker container using Terraform Infrastructure as Code (IaC).
 
+## Tools Used
 
+* Terraform
+* Docker Desktop
 
-\## Tools Used
+## Resources Created
 
+* Docker Image: nginx:latest
+* Docker Container: terraform-nginx
 
-
-\* Terraform
-
-\* Docker Desktop
-
-
-
-\## Resources Created
-
-
-
-\* Docker Image: nginx:latest
-
-\* Docker Container: terraform-nginx
-
-
-
-\## Commands Executed
-
-
+## Commands Executed
 
 terraform init
 
-
-
 terraform plan
-
-
 
 terraform apply
 
-
-
 terraform state list
-
-
 
 terraform destroy
 
-
-
-\## Verification
-
-
+## Verification
 
 Application accessible at:
 
-
-
 http://localhost:8080
 
-
-
-\## Outcome
-
-
+## Outcome
 
 Successfully provisioned and managed Docker infrastructure using Terraform.
-
-
-
